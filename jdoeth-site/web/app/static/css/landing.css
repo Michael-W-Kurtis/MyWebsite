@@ -542,16 +542,17 @@ code { font-family: var(--mono); font-size: .875em; }
   padding: 0 24px 40px;
 }
 .sheet--wide { max-width: var(--page); }
-.sheet--resume { max-width: min(var(--page), 100%); }
+.sheet--resume { max-width: min(960px, 100%); }
 
 .resume-embed {
   display: block;
   width: 100%;
-  /* Letter is 11/8.5. A short box makes the built-in viewer Fit-Page and
-     the resume looks postage-stamp small. Fill the viewport; FitH on the
-     object URL then sizes the page to width. */
-  height: calc(100vh - 150px);
-  min-height: 90vh;
+  /* Native PDF viewers Fit-Page. A short-wide box (90vh on a laptop) is
+     wider than letter, so the page shrinks to the height. Letter aspect
+     makes Fit-Page == Fit-Width regardless of #view= fragments. */
+  height: auto;
+  aspect-ratio: 8.5 / 11;
+  min-height: 0;
   border: 1px solid var(--line);
   border-radius: var(--r-lg);
   background: var(--surface);
