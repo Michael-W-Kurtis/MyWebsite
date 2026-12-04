@@ -1,78 +1,92 @@
-# Michael Kurtis
+Michael Kurtis
+mwmkurtis@gmail.com
+SUMMARY
+Manhattan University graduate with a Master of Science in Computer Engineering. Pursuing entry-level roles in
+Linux Systems Administration, Cybersecurity, IT Services, or related technology roles. Experience with Linux,
+Python, AWS, AI integration, and technical troubleshooting through academic, research, and personal projects.
 
-Rockville Centre, NY | (917) 723-6574 | [mwmkurtis@gmail.com](mailto:mwmkurtis@gmail.com)
+Rockville Centre, NY
 
----
+michaelkurtis.org
 
-## Education
+(917) 723-6574
 
-**Manhattan University** — Riverdale, NY  
-Masters of Science in Computer Engineering | May 2026  
-Bachelors of Science in Computer Engineering, Cybersecurity Concentration | May 2025  
+EDUCATION
+Manhattan University, Riverdale, NY
+Master of Science in Computer Engineering
+Bachelor of Science in Computer Engineering, Cybersecurity Concentration
+Four-Year Merit Scholarship, Dean’s List (Spring 2022, Fall 2024, Spring 2025)
 
-- GPA: 3.3  
-- Honors: Four Year Merit Scholarship, Dean’s List (Spring 2022, Fall 2024, Spring 2025)  
-- Relevant Coursework: Data & Applications Security, Mobile Applications Cybersecurity, Operating Systems, Computer Architecture, Data Structures & Algorithms, Software Engineering, Digital Systems, Electronics
+May 2026
+May 2025
 
----
+RELEVANT COURSEWORK
+Operating Systems | Computer Architecture | Data & Applications Security | Mobile Applications Cybersecurity |
+Cyber-Physical Security | Data Structures & Algorithms | Software Engineering
 
-## Technical Skills
+TECHNICAL SKILLS
+Languages: Python, Bash, JavaScript, Visual Basic, SQL
+Platforms: Linux, Windows, Windows Subsystems for Linux, macOS, AWS, OpenClaw, Hermes, Btrfs
+Tools: PowerShell, Wireshark, Ansible, Nmap/Zenmap, Git/GitHub, Docker, Terraform, AWS CLI, Wazuh, Ekahau AI
+Pro, Microsoft Excel, Prometheus, Grafana, Wireguard, Ansible, OpenSSH, Borg, Tmux, Cron, CIFS/SMB, SFTP
 
-- **Languages:** Python, Bash Scripts, JavaScript, Java, C/C++/C#, Visual Basic, SQL  
-- **Software & Tools:** Linux, Windows, macOS, OpenClaw, Hermes, PowerShell, Wireshark, Nmap/Zenmap, Git/GitHub, Docker, Ekahau AI Pro, Prometheus, Grafana, Revit, AutoCAD, Bluebeam Revu, Microsoft Office Suite, Google Workplace Suite
+PROFESSIONAL EXPERIENCE
+Manhattan University, Graduate Assistant
 
----
+Aug 2025 – May 2026
+●  Supported a help desk, tutoring undergraduates on computer and electrical engineering assignments; graded
 
-## Professional Experience
+coursework in electronic systems, electromagnetics and statistics.
 
-**Manhattan University** — Graduate Assistant  
-*August 2025 – May 2026*  
-- Staffed a help desk, providing tutoring and assistance with computer/electrical engineering assignments to underclassmen as needed.  
-- Graded and provided feedback to students on papers and tests for courses on Electronic Systems, Electromagnetics, and Statistics.
+AMA Group, TM Technologies Intern
 
-**AMA Group** — TM Technologies Intern  
-*May 2025 – August 2025*  
-- Performed network software simulation and conducted on-site heatmapping surveys with Ekahau AI Pro to optimize signal coverage and identify connectivity vulnerabilities.  
-- Designed Main Distribution Frames (MDF) and critical telecommunications spaces on construction documents using Revit, ensuring robust network infrastructure layout.
+May 2025 – Aug 2025
+●  Performed network simulations and on-site Ekahau heatmapping surveys to optimize wireless coverage and
 
-**IRES Spain Research Program** — Student Researcher  
-*May 2024 – July 2024*  
-- Engineered an Artificial Intelligence-based vision assistant for visually impaired users, focusing on real-time processing and accessibility.  
-- Developed Python software tools to interface and integrate data exchange between several open-source AI models, ensuring system modularity.
+identify connectivity vulnerabilities; designed MDF and telecommunications spaces using Revit.
 
-**Kurtis Consulting LLC (Family Business)** — Intern  
-*June 2023 – August 2023*  
-- Programmed automation scripts using Visual Basic code in Excel to parse raw financial data and generate streamlined income and expense reports.  
-- Utilized JavaScript to develop custom integrations across Google Forms, Sheets, and Docs, significantly automating onboarding and invoicing document creation.
+IRES Spain Research Program, Student Researcher
 
-**Current Home NY** — Storeroom Assistant  
-*December 2022 – January 2023*  
-- Managed and organized daily shipments of 30+ boxes, utilizing Lightspeed Retail to automate inventory tracking.  
-- Maintained detailed inventory lists, assuring the accuracy and integrity of stock records.
+May 2024 – Jul 2024
 
-**Manhattan College** — Conference Assistant  
-*May 2022 – August 2022*  
-- Ensured effective operation and system security of audio-visual technology for events by setting up, troubleshooting, and breaking down projectors, laptops, microphones, and webcams.  
-- Collaborated with event teams to ensure high satisfaction for guests.
+●  Engineered an AI-based vision assistant to assist visually impaired users in real time and developed Python
 
----
+tools to interface between different open-source AI models.
 
-## Academic & Personal Projects
+Kurtis Consulting LLC, Intern (Family Business)
 
-**AI and Artificial Intelligence**  
-*Winter 2026 – Ongoing*  
-- Built a multi-agent home lab using Ubuntu Linux, Windows Subsystem for Linux, OpenClaw, and Hermes, integrating Gemini Flash as a default backend model and Gemini Pro as fallback.  
-- Devised agentic tasks including log file analysis for cyber forensics, email management, parsing spreadsheets, and web crawling.
+Jun 2023 – Aug 2023
 
-**Python Automation & API**  
-*Fall 2023 – Ongoing*  
-- Developed a data extraction script using the Spotify API with OAuth2 authentication and input validation to securely retrieve and sort detailed user, genre, and contact information from playlists.  
-- Created multiple automation scripts using PyAutoGUI and PyInstaller to manage administrative tasks, including class registration and text parsing.
+●  Created VBA/Excel scripts to convert financial data into income and expense reports and built JavaScript
 
-**Visual Basic Applications**  
-*Spring 2022*  
-- Designed and developed programs and interfaces within VBA/Excel environments.
+integrations across Google Forms, Sheets and Docs to automate onboarding and invoicing.
 
-**Robotics & Embedded Systems**  
-*2021*  
-- Designed, assembled, and programmed autonomous robots in C code to interface with camera color-tracking technology and navigate complex maze challenges.
+SELECTED TECHNICAL PROJECTS
+Portfolio Website
+
+Summer 2026 – Present
+
+●  Developed a personal website with Claude assistance to showcase software projects including customized
+
+glitch-art tools and personal games; deployed the website on an AWS EC2 instance.
+
+AI Home Lab
+
+Winter 2026 – Present
+
+●  Built a Linux-based home lab using Ubuntu, SSH, Docker, Cron, OpenClaw and Hermes; integrated Gemini
+
+models for agentic tasks including log file analysis for cyber forensics, and email management.
+
+Python Automation & API
+
+Fall 2023 - Present
+●  Developed a data extraction script using the Spotify API with OAuth2 authentication and input validation to
+
+securely retrieve and sort detailed playlist and user metadata.
+
+●  Created multiple automation scripts using PyAutoGUI and PyInstaller to manage repetitive administrative
+
+tasks, including class registration and text parsing.
+
+

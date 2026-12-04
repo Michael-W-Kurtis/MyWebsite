@@ -2,21 +2,19 @@
 {% block title %}Resume — {{ owner }}{% endblock %}
 
 {% block content %}
-<section class="sheet">
+<section class="sheet sheet--resume">
   {% if resume_missing %}
   <div class="notice notice--warn">
     <strong>No resume file found.</strong>
-    Create <code>web/content/resume.md</code> and reload. Nothing else needs to change.
+    Place <code>web/content/resume.pdf</code> and reload. Nothing else needs to change.
   </div>
-  {% endif %}
-
+  {% else %}
   <div class="sheet__actions">
-    {% if has_pdf %}<a class="btn btn--ghost" href="/resume.pdf">Download PDF</a>{% endif %}
-    <button class="btn btn--ghost" type="button" onclick="window.print()">Print</button>
+    <a class="btn btn--ghost" href="/resume.pdf" download="resume.pdf">Download PDF</a>
   </div>
-
-  <article class="prose">
-    {{ resume_html|safe }}
-  </article>
+  <object class="resume-embed" data="/resume.pdf" type="application/pdf" title="Resume">
+    <p>This browser cannot display PDFs. <a href="/resume.pdf">Download the resume</a>.</p>
+  </object>
+  {% endif %}
 </section>
 {% endblock %}

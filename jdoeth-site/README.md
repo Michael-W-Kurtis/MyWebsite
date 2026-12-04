@@ -73,18 +73,16 @@ from the source and is not affected either way.
 
 ### Replace the resume
 
-Overwrite this file with the real resume, in Markdown:
+Overwrite this file with the real resume, as a PDF:
 
 | | |
 |---|---|
-| **Repository path** | `web/content/resume.md` |
-| **Path in container** | `/app/content/resume.md` |
+| **Repository path** | `web/content/resume.pdf` |
+| **Path in container** | `/app/content/resume.pdf` |
 
 The directory is bind-mounted **read-only** into the container, so an edit on the
-host is live on the next page load. No rebuild, no restart.
-
-Optionally drop a PDF at `web/content/resume.pdf` — filename exactly that — and a
-"Download PDF" button appears on the page automatically.
+host is live on the next page load. No rebuild, no restart. `/resume` embeds the
+PDF; `/resume.pdf` serves it with `Content-Disposition: inline`.
 
 ### Replace the photos
 

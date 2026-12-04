@@ -6,9 +6,8 @@ import ipaddress
 import logging
 from datetime import datetime, timezone
 
-import markdown
 from fastapi import APIRouter, Request
-from fastapi.responses import HTMLResponse, RedirectResponse
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
 from fastapi.templating import Jinja2Templates
 
 from .. import batch_spec, config, db, games as games_registry, pixelsort_spec, pnglitch_spec, runner
@@ -20,7 +19,6 @@ templates = Jinja2Templates(directory=str(config.BASE_DIR / "templates"))
 # The heading used both for the card on /projects and the games index itself.
 GAMES_GROUP_TITLE = "My Highschool Projects"
 
-RESUME_MD = config.CONTENT_DIR / "resume.md"
 RESUME_PDF = config.CONTENT_DIR / "resume.pdf"
 
 
@@ -43,31 +41,22 @@ async def landing(request: Request):
 
 @router.get("/resume", response_class=HTMLResponse)
 async def resume(request: Request):
-    if RESUME_MD.exists():
-        body = markdown.markdown(
-            RESUME_MD.read_text(encoding="utf-8"),
-            extensions=["extra", "sane_lists", "toc"],
-        )
-        missing = False
-    else:
-        body = "<p>No resume file found. Add <code>web/content/resume.md</code>.</p>"
-        missing = True
-
     ctx = _base_context("resume")
-    ctx["resume_html"] = body
-    ctx["resume_missing"] = missing
-    ctx["has_pdf"] = RESUME_PDF.exists()
+    ctx["resume_missing"] = not RESUME_PDF.exists()
     return templates.TemplateResponse(request, "resume.html", ctx)
 
 
 @router.get("/resume.pdf")
 async def resume_pdf():
-    from fastapi.responses import FileResponse
-
     if not RESUME_PDF.exists():
         return RedirectResponse("/resume", status_code=302)
-    return FileResponse(RESUME_PDF, media_type="application/pdf",
-                        filename="Jonathan-Doeth-Resume.pdf")
+    # inline so /resume can embed the file; the page's download link still forces a save
+    return FileResponse(
+        RESUME_PDF,
+        media_type="application/pdf",
+        filename="resume.pdf",
+        content_disposition_type="inline",
+    )
 
 
 @router.get("/projects", response_class=HTMLResponse)

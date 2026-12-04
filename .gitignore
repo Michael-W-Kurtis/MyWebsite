@@ -2,7 +2,6 @@
 data/
 __pycache__/
 *.pyc
-web/content/resume.pdf
 /jdoeth-site/web/.venv
 
 # Unity builds are deliberately NOT ignored. They are large, but they are also

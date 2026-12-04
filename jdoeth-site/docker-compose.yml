@@ -44,7 +44,7 @@ services:
       TZ: ${TZ:-UTC}
     volumes:
       - sitedata:/data
-      # Read-only bind mount: edit web/content/resume.md on the host and the
+      # Read-only bind mount: edit web/content/resume.pdf on the host and the
       # change is live on the next request. No rebuild.
       - ./web/content:/app/content:ro
     # A sort is a CPU-bound Python loop. Without a ceiling one visitor with a
